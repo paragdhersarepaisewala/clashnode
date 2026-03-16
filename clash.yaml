@@ -8,23 +8,20 @@ hosts:
   .googleapis.cn: 142.250.196.131
   .google.cn: 142.250.196.131
 proxies:
-  - {name: "[VMess] 亚太地区 V2CROSS.COM", server: 103.181.164.237, port: 52283, type: vmess, uuid: 418048af-a293-4b99-9b0c-98ca3580dd24, alterId: 64, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动", server: cn02.365cloud5878.com, port: 6022, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 2", server: cn02.365cloud5878.com, port: 6004, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 3", server: cn02.365cloud5878.com, port: 6043, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 4", server: cn02.365cloud5878.com, port: 6029, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 5", server: cn02.365cloud5878.com, port: 6024, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 6", server: cn02.365cloud5878.com, port: 6029, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 7", server: cn02.365cloud5878.com, port: 6049, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 8", server: cn02.365cloud5878.com, port: 6037, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 9", server: cn02.365cloud5878.com, port: 6005, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 10", server: cn02.365cloud5878.com, port: 6050, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-  - {name: "[VMess] 广东省 移动 11", server: cn02.365cloud5878.com, port: 6034, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[VMess] 亚太地区 V2CROSS.COM", server: 103.181.164.237, port: 34114, type: vmess, uuid: 418048af-a293-4b99-9b0c-98ca3580dd24, alterId: 64, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[VMess] 广东省东莞市 电信IDC机房", server: cn02.365cloud5878.com, port: 6034, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[VMess] 广东省东莞市 电信IDC机房 2", server: cn02.365cloud5878.com, port: 6004, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[VMess] 广东省东莞市 电信IDC机房 3", server: cn02.365cloud5878.com, port: 6017, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[VMess] 广东省东莞市 电信IDC机房 4", server: cn02.365cloud5878.com, port: 6024, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[VMess] 广东省东莞市 电信IDC机房 5", server: cn02.365cloud5878.com, port: 6032, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[VMess] 广东省东莞市 电信IDC机房 6", server: cn02.365cloud5878.com, port: 6052, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[VMess] 广东省东莞市 电信IDC机房 7", server: cn02.365cloud5878.com, port: 6043, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+  - {name: "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM", server: 78.159.131.12, port: 28259, type: trojan, password: MeaDiUmPlkWbZJ2BON8tz, sni: ads.x5.ru, skip-cert-verify: true, udp: true}
   - {name: "[VMess] 🇨🇦 _CA_加拿大", server: 108.181.10.17, port: 80, type: vmess, uuid: 474e8680-701f-11ee-b436-205c6d5f5d78, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /, headers: {Host: teams.microsoft.com}}, udp: true}
   - {name: "[SS] 🇨🇭 _CH_瑞士", server: 84.17.53.163, port: 80, type: ss, cipher: aes-256-cfb, password: asdKkaskJKfnsa, udp: true}
   - {name: "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国", server: 107.167.182.230, port: 80, type: vmess, uuid: efcb7d7c-c582-46f5-eeff-0e553342528d, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /tg@hkaa0, headers: {Host: br.gy.youxuan-1.66688888.xyz}}, udp: true}
-  - {name: "[VMess] 🇨🇳 中国 阿里云", server: n1753598445.74qxv.top, port: 443, type: vmess, uuid: f53b95dc-3ec3-49a2-803a-510e614ae577, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: n1753598445.74qxv.top, network: ws, ws-opts: {path: /, headers: {Host: n1753598445.74qxv.top}}, udp: true}
   - {name: "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国", server: flkf2.shabijichang.com, port: 80, type: vmess, uuid: c458695d-6908-45c3-9512-e0c46418454c, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /, headers: {Host: flkf2.shabijichang.com}}, udp: true}
+  - {name: "[Trojan] 🇪🇸 西班牙 V2CROSS.COM", server: 80.173.230.196, port: 26279, type: trojan, password: a5inYFE=JGV89+hjxIqgDp1tcWBd6, sni: io.ozone.ru, skip-cert-verify: true, udp: true}
   - {name: "[SS] 🇫🇷 _FR_法国", server: 51.158.54.209, port: 443, type: ss, cipher: aes-256-cfb, password: asdKkaskJKfnsa, udp: true}
   - {name: "[Trojan] 🇫🇷 法国 - 巴黎 - 1", server: 13.36.148.207, port: 22223, type: trojan, password: telegram-id-directvpn, sni: trojan.burgerip.co.uk, skip-cert-verify: true, udp: true}
   - {name: "[Trojan] 🇫🇷 法国 - 巴黎 - 2", server: 13.36.148.207, port: 22222, type: trojan, password: telegram-id-privatevpns, skip-cert-verify: true, udp: true}
@@ -52,8 +49,10 @@ proxies:
   - {name: "[SS] 🇺🇸 美国 - Somers - 2", server: tinkered-pennies-puppies.freesocks.work, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: hbGrpfvNrJsUmKmPbR3iY2, udp: true}
   - {name: "[VMess] 🇺🇸 美国 - 洛杉矶 - 1", server: 82.198.246.97, port: 180, type: vmess, uuid: d13fc2f5-3e05-4795-81eb-44143a09e552, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
   - {name: "[VMess] 🇺🇸 美国 - 紐約 - 3", server: 172.67.157.61, port: 80, type: vmess, uuid: 4e45c1b4-9107-45dd-9995-cdf7cbb44d9d, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, servername: m9o0.1xq.indevs.in, network: ws, ws-opts: {path: /iSRWSKUJKNuXvVzsYHmsMrnO}, udp: true}
+  - {name: "[VMess] 🇺🇸 美国 CloudFlare节点", server: fbnhu.0wu.ccwu.cc, port: 80, type: vmess, uuid: 8ea1b89f-21d5-49b9-9bcd-1ad9ac39b4ba, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /, headers: {Host: fbnhu.0wu.ccwu.cc}}, udp: true}
   - {name: "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司", server: series-a2.samanehha.co, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: W74XFALLLuw6m5IA, udp: true}
-  - {name: "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2", server: series-a1.samanehha.co, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: W74XFALLLuw6m5IA, udp: true}
+  - {name: "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2", server: admin.c1.webramz.co, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: W74XFALLLuw6m5IA, udp: true}
+  - {name: "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 3", server: admin.c1.havij.co, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: 1kVr0KATIJI7mwOF, udp: true}
   - {name: "[SS] 🇻🇳 越南 - Hải Dương - 1", server: 103.186.154.145, port: 38388, type: ss, cipher: aes-256-cfb, password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV, udp: true}
   - {name: "[SS] 🇻🇳 越南 - Hải Dương - 10", server: 103.186.155.103, port: 38388, type: ss, cipher: aes-256-cfb, password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV, udp: true}
   - {name: "[SS] 🇻🇳 越南 - Hải Dương - 11", server: 103.186.155.64, port: 38388, type: ss, cipher: aes-256-cfb, password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV, udp: true}
@@ -96,22 +95,19 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] 亚太地区 V2CROSS.COM"
-      - "[VMess] 广东省 移动"
-      - "[VMess] 广东省 移动 2"
-      - "[VMess] 广东省 移动 3"
-      - "[VMess] 广东省 移动 4"
-      - "[VMess] 广东省 移动 5"
-      - "[VMess] 广东省 移动 6"
-      - "[VMess] 广东省 移动 7"
-      - "[VMess] 广东省 移动 8"
-      - "[VMess] 广东省 移动 9"
-      - "[VMess] 广东省 移动 10"
-      - "[VMess] 广东省 移动 11"
+      - "[VMess] 广东省东莞市 电信IDC机房"
+      - "[VMess] 广东省东莞市 电信IDC机房 2"
+      - "[VMess] 广东省东莞市 电信IDC机房 3"
+      - "[VMess] 广东省东莞市 电信IDC机房 4"
+      - "[VMess] 广东省东莞市 电信IDC机房 5"
+      - "[VMess] 广东省东莞市 电信IDC机房 6"
+      - "[VMess] 广东省东莞市 电信IDC机房 7"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
-      - "[VMess] 🇨🇳 中国 阿里云"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
+      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 2"
@@ -139,8 +135,10 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - Somers - 2"
       - "[VMess] 🇺🇸 美国 - 洛杉矶 - 1"
       - "[VMess] 🇺🇸 美国 - 紐約 - 3"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2"
+      - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 3"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
       - "[SS] 🇻🇳 越南 - Hải Dương - 11"
@@ -178,22 +176,19 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] 亚太地区 V2CROSS.COM"
-      - "[VMess] 广东省 移动"
-      - "[VMess] 广东省 移动 2"
-      - "[VMess] 广东省 移动 3"
-      - "[VMess] 广东省 移动 4"
-      - "[VMess] 广东省 移动 5"
-      - "[VMess] 广东省 移动 6"
-      - "[VMess] 广东省 移动 7"
-      - "[VMess] 广东省 移动 8"
-      - "[VMess] 广东省 移动 9"
-      - "[VMess] 广东省 移动 10"
-      - "[VMess] 广东省 移动 11"
+      - "[VMess] 广东省东莞市 电信IDC机房"
+      - "[VMess] 广东省东莞市 电信IDC机房 2"
+      - "[VMess] 广东省东莞市 电信IDC机房 3"
+      - "[VMess] 广东省东莞市 电信IDC机房 4"
+      - "[VMess] 广东省东莞市 电信IDC机房 5"
+      - "[VMess] 广东省东莞市 电信IDC机房 6"
+      - "[VMess] 广东省东莞市 电信IDC机房 7"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
-      - "[VMess] 🇨🇳 中国 阿里云"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
+      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 2"
@@ -221,8 +216,10 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - Somers - 2"
       - "[VMess] 🇺🇸 美国 - 洛杉矶 - 1"
       - "[VMess] 🇺🇸 美国 - 紐約 - 3"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2"
+      - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 3"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
       - "[SS] 🇻🇳 越南 - Hải Dương - 11"
@@ -260,22 +257,19 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] 亚太地区 V2CROSS.COM"
-      - "[VMess] 广东省 移动"
-      - "[VMess] 广东省 移动 2"
-      - "[VMess] 广东省 移动 3"
-      - "[VMess] 广东省 移动 4"
-      - "[VMess] 广东省 移动 5"
-      - "[VMess] 广东省 移动 6"
-      - "[VMess] 广东省 移动 7"
-      - "[VMess] 广东省 移动 8"
-      - "[VMess] 广东省 移动 9"
-      - "[VMess] 广东省 移动 10"
-      - "[VMess] 广东省 移动 11"
+      - "[VMess] 广东省东莞市 电信IDC机房"
+      - "[VMess] 广东省东莞市 电信IDC机房 2"
+      - "[VMess] 广东省东莞市 电信IDC机房 3"
+      - "[VMess] 广东省东莞市 电信IDC机房 4"
+      - "[VMess] 广东省东莞市 电信IDC机房 5"
+      - "[VMess] 广东省东莞市 电信IDC机房 6"
+      - "[VMess] 广东省东莞市 电信IDC机房 7"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
-      - "[VMess] 🇨🇳 中国 阿里云"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
+      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 2"
@@ -303,8 +297,10 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - Somers - 2"
       - "[VMess] 🇺🇸 美国 - 洛杉矶 - 1"
       - "[VMess] 🇺🇸 美国 - 紐約 - 3"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2"
+      - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 3"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
       - "[SS] 🇻🇳 越南 - Hải Dương - 11"
@@ -342,22 +338,19 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] 亚太地区 V2CROSS.COM"
-      - "[VMess] 广东省 移动"
-      - "[VMess] 广东省 移动 2"
-      - "[VMess] 广东省 移动 3"
-      - "[VMess] 广东省 移动 4"
-      - "[VMess] 广东省 移动 5"
-      - "[VMess] 广东省 移动 6"
-      - "[VMess] 广东省 移动 7"
-      - "[VMess] 广东省 移动 8"
-      - "[VMess] 广东省 移动 9"
-      - "[VMess] 广东省 移动 10"
-      - "[VMess] 广东省 移动 11"
+      - "[VMess] 广东省东莞市 电信IDC机房"
+      - "[VMess] 广东省东莞市 电信IDC机房 2"
+      - "[VMess] 广东省东莞市 电信IDC机房 3"
+      - "[VMess] 广东省东莞市 电信IDC机房 4"
+      - "[VMess] 广东省东莞市 电信IDC机房 5"
+      - "[VMess] 广东省东莞市 电信IDC机房 6"
+      - "[VMess] 广东省东莞市 电信IDC机房 7"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
-      - "[VMess] 🇨🇳 中国 阿里云"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
+      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 2"
@@ -385,8 +378,10 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - Somers - 2"
       - "[VMess] 🇺🇸 美国 - 洛杉矶 - 1"
       - "[VMess] 🇺🇸 美国 - 紐約 - 3"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2"
+      - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 3"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
       - "[SS] 🇻🇳 越南 - Hải Dương - 11"
@@ -425,22 +420,19 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] 亚太地区 V2CROSS.COM"
-      - "[VMess] 广东省 移动"
-      - "[VMess] 广东省 移动 2"
-      - "[VMess] 广东省 移动 3"
-      - "[VMess] 广东省 移动 4"
-      - "[VMess] 广东省 移动 5"
-      - "[VMess] 广东省 移动 6"
-      - "[VMess] 广东省 移动 7"
-      - "[VMess] 广东省 移动 8"
-      - "[VMess] 广东省 移动 9"
-      - "[VMess] 广东省 移动 10"
-      - "[VMess] 广东省 移动 11"
+      - "[VMess] 广东省东莞市 电信IDC机房"
+      - "[VMess] 广东省东莞市 电信IDC机房 2"
+      - "[VMess] 广东省东莞市 电信IDC机房 3"
+      - "[VMess] 广东省东莞市 电信IDC机房 4"
+      - "[VMess] 广东省东莞市 电信IDC机房 5"
+      - "[VMess] 广东省东莞市 电信IDC机房 6"
+      - "[VMess] 广东省东莞市 电信IDC机房 7"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
-      - "[VMess] 🇨🇳 中国 阿里云"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
+      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 2"
@@ -468,8 +460,10 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - Somers - 2"
       - "[VMess] 🇺🇸 美国 - 洛杉矶 - 1"
       - "[VMess] 🇺🇸 美国 - 紐約 - 3"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2"
+      - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 3"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
       - "[SS] 🇻🇳 越南 - Hải Dương - 11"
@@ -523,22 +517,19 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[VMess] 亚太地区 V2CROSS.COM"
-      - "[VMess] 广东省 移动"
-      - "[VMess] 广东省 移动 2"
-      - "[VMess] 广东省 移动 3"
-      - "[VMess] 广东省 移动 4"
-      - "[VMess] 广东省 移动 5"
-      - "[VMess] 广东省 移动 6"
-      - "[VMess] 广东省 移动 7"
-      - "[VMess] 广东省 移动 8"
-      - "[VMess] 广东省 移动 9"
-      - "[VMess] 广东省 移动 10"
-      - "[VMess] 广东省 移动 11"
+      - "[VMess] 广东省东莞市 电信IDC机房"
+      - "[VMess] 广东省东莞市 电信IDC机房 2"
+      - "[VMess] 广东省东莞市 电信IDC机房 3"
+      - "[VMess] 广东省东莞市 电信IDC机房 4"
+      - "[VMess] 广东省东莞市 电信IDC机房 5"
+      - "[VMess] 广东省东莞市 电信IDC机房 6"
+      - "[VMess] 广东省东莞市 电信IDC机房 7"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
-      - "[VMess] 🇨🇳 中国 阿里云"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
+      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 2"
@@ -566,8 +557,10 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - Somers - 2"
       - "[VMess] 🇺🇸 美国 - 洛杉矶 - 1"
       - "[VMess] 🇺🇸 美国 - 紐約 - 3"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2"
+      - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 3"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
       - "[SS] 🇻🇳 越南 - Hải Dương - 11"
@@ -626,8 +619,10 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - Somers - 2"
       - "[VMess] 🇺🇸 美国 - 洛杉矶 - 1"
       - "[VMess] 🇺🇸 美国 - 紐約 - 3"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司"
       - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 2"
+      - "[SS] 🇺🇸 美国 华盛顿州昆西Microsoft公司 3"
   - name: 🇹🇼 台湾
     type: select
     proxies:
