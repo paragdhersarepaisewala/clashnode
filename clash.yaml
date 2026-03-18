@@ -9,12 +9,13 @@ hosts:
   .google.cn: 142.250.196.131
 proxies:
   - {name: "[Trojan] 🇦🇺 澳大利亚 - 悉尼 - 1", server: engaged-ram.rooster465.autos, port: 443, type: trojan, password: IL37892054, skip-cert-verify: true, udp: true}
+  - {name: "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM", server: 78.159.131.12, port: 28259, type: trojan, password: MeaDiUmPlkWbZJ2BON8tz, sni: ads.x5.ru, skip-cert-verify: true, udp: true}
   - {name: "[VMess] 🇨🇦 _CA_加拿大", server: 108.181.10.17, port: 80, type: vmess, uuid: 474e8680-701f-11ee-b436-205c6d5f5d78, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /, headers: {Host: teams.microsoft.com}}, udp: true}
   - {name: "[SS] 🇨🇭 _CH_瑞士", server: 84.17.53.163, port: 80, type: ss, cipher: aes-256-cfb, password: asdKkaskJKfnsa, udp: true}
   - {name: "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国", server: 107.167.182.230, port: 80, type: vmess, uuid: efcb7d7c-c582-46f5-eeff-0e553342528d, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /tg@hkaa0, headers: {Host: br.gy.youxuan-1.66688888.xyz}}, udp: true}
+  - {name: "[VMess] 🇨🇳 中国 V2CROSS.COM", server: v30.hdacd.com, port: 30830, type: vmess, uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
   - {name: "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国", server: flkf2.shabijichang.com, port: 80, type: vmess, uuid: c458695d-6908-45c3-9512-e0c46418454c, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /, headers: {Host: flkf2.shabijichang.com}}, udp: true}
   - {name: "[SS] 🇪🇸 西班牙 - 马德里 - 1", server: 5.188.181.201, port: 9019, type: ss, cipher: aes-256-cfb, password: GA9KzeEgvfxNrgmM, udp: true}
-  - {name: "[Trojan] 🇪🇸 西班牙 V2CROSS.COM", server: 80.173.231.254, port: 12420, type: trojan, password: wp9IsiY82uQhcmgNC1eoBM, sni: www.semanticstaplegun.click, skip-cert-verify: true, udp: true}
   - {name: "[SS] 🇫🇷 _FR_法国", server: 51.158.54.209, port: 443, type: ss, cipher: aes-256-cfb, password: asdKkaskJKfnsa, udp: true}
   - {name: "[Trojan] 🇫🇷 法国 - 巴黎 - 1", server: 15.224.60.191, port: 22223, type: trojan, password: telegram-id-directvpn, sni: trojan.burgerip.co.uk, skip-cert-verify: true, udp: true}
   - {name: "[VMess] 🇫🇷 法国 - 巴黎 - 2", server: 2001:bc8:32d7:302::10, port: 44579, type: vmess, uuid: 8e34e170-13ae-4892-9d20-05962acc9f84, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?BIA_TELEGRAM@AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1", headers: {Host: AZERB.NET}}, udp: true}
@@ -46,6 +47,8 @@ proxies:
   - {name: "[SS] 🇺🇸 美国 - 洛杉矶 - 4", server: 88.210.36.107, port: 2377, type: ss, cipher: chacha20-ietf-poly1305, password: t0srmdxrm3xyjnvqz9ewlxb2myq7rjuv, plugin: obfs, plugin-opts: {mode: tls, host: 817aa69.default.nintendo.com:112719}, udp: true}
   - {name: "[SS] 🇺🇸 美国 - 洛杉矶 - 5", server: 88.210.36.109, port: 2377, type: ss, cipher: chacha20-ietf-poly1305, password: t0srmdxrm3xyjnvqz9ewlxb2myq7rjuv, plugin: obfs, plugin-opts: {mode: tls, host: 817aa69.default.nintendo.com:112719}, udp: true}
   - {name: "[SS] 🇺🇸 美国 - 洛杉矶 - 6", server: 88.210.36.108, port: 2377, type: ss, cipher: chacha20-ietf-poly1305, password: t0srmdxrm3xyjnvqz9ewlxb2myq7rjuv, plugin: obfs, plugin-opts: {mode: tls, host: 817aa69.default.nintendo.com:112719}, udp: true}
+  - {name: "[VMess] 🇺🇸 美国 CloudFlare节点", server: nmju.1jj.ccwu.cc, port: 80, type: vmess, uuid: 4e45c1b4-9107-45dd-9995-cdf7cbb44d9d, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /, headers: {Host: nmju.1jj.ccwu.cc}}, udp: true}
+  - {name: "[VMess] 🇺🇸 美国 CloudFlare节点 2", server: yyynm.2nn.ccwu.cc, port: 80, type: vmess, uuid: 4e45c1b4-9107-45dd-9995-cdf7cbb44d9d, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, servername: yyynm.2nn.ccwu.cc, network: ws, ws-opts: {path: /, headers: {Host: yyynm.2nn.ccwu.cc}}, udp: true}
   - {name: "[SS] 🇺🇸 美国 DXC Technology", server: 20.90.104.203, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: W74XFALLLuw6m5IA, udp: true}
   - {name: "[SS] 🇻🇳 越南 - Hải Dương - 1", server: 103.186.154.190, port: 38388, type: ss, cipher: aes-256-cfb, password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV, udp: true}
   - {name: "[SS] 🇻🇳 越南 - Hải Dương - 10", server: 103.186.154.159, port: 38388, type: ss, cipher: aes-256-cfb, password: Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV, udp: true}
@@ -85,12 +88,13 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[Trojan] 🇦🇺 澳大利亚 - 悉尼 - 1"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
+      - "[VMess] 🇨🇳 中国 V2CROSS.COM"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
       - "[SS] 🇪🇸 西班牙 - 马德里 - 1"
-      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[VMess] 🇫🇷 法国 - 巴黎 - 2"
@@ -122,6 +126,8 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 4"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 5"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 6"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点 2"
       - "[SS] 🇺🇸 美国 DXC Technology"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
@@ -156,12 +162,13 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[Trojan] 🇦🇺 澳大利亚 - 悉尼 - 1"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
+      - "[VMess] 🇨🇳 中国 V2CROSS.COM"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
       - "[SS] 🇪🇸 西班牙 - 马德里 - 1"
-      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[VMess] 🇫🇷 法国 - 巴黎 - 2"
@@ -193,6 +200,8 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 4"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 5"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 6"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点 2"
       - "[SS] 🇺🇸 美国 DXC Technology"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
@@ -227,12 +236,13 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[Trojan] 🇦🇺 澳大利亚 - 悉尼 - 1"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
+      - "[VMess] 🇨🇳 中国 V2CROSS.COM"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
       - "[SS] 🇪🇸 西班牙 - 马德里 - 1"
-      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[VMess] 🇫🇷 法国 - 巴黎 - 2"
@@ -264,6 +274,8 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 4"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 5"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 6"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点 2"
       - "[SS] 🇺🇸 美国 DXC Technology"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
@@ -298,12 +310,13 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[Trojan] 🇦🇺 澳大利亚 - 悉尼 - 1"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
+      - "[VMess] 🇨🇳 中国 V2CROSS.COM"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
       - "[SS] 🇪🇸 西班牙 - 马德里 - 1"
-      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[VMess] 🇫🇷 法国 - 巴黎 - 2"
@@ -335,6 +348,8 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 4"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 5"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 6"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点 2"
       - "[SS] 🇺🇸 美国 DXC Technology"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
@@ -370,12 +385,13 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[Trojan] 🇦🇺 澳大利亚 - 悉尼 - 1"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
+      - "[VMess] 🇨🇳 中国 V2CROSS.COM"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
       - "[SS] 🇪🇸 西班牙 - 马德里 - 1"
-      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[VMess] 🇫🇷 法国 - 巴黎 - 2"
@@ -407,6 +423,8 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 4"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 5"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 6"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点 2"
       - "[SS] 🇺🇸 美国 DXC Technology"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
@@ -458,12 +476,13 @@ proxy-groups:
       - 🇹🇼 台湾
       - 🇸🇬 新加坡
       - "[Trojan] 🇦🇺 澳大利亚 - 悉尼 - 1"
+      - "[Trojan] 🇧🇬 保加利亚 V2CROSS.COM"
       - "[VMess] 🇨🇦 _CA_加拿大"
       - "[SS] 🇨🇭 _CH_瑞士"
       - "[VMess] 🇨🇳 _TW_台湾->🇺🇸_US_美国"
+      - "[VMess] 🇨🇳 中国 V2CROSS.COM"
       - "[VMess] 🇩🇪 _US_美国->🇩🇪_DE_德国"
       - "[SS] 🇪🇸 西班牙 - 马德里 - 1"
-      - "[Trojan] 🇪🇸 西班牙 V2CROSS.COM"
       - "[SS] 🇫🇷 _FR_法国"
       - "[Trojan] 🇫🇷 法国 - 巴黎 - 1"
       - "[VMess] 🇫🇷 法国 - 巴黎 - 2"
@@ -495,6 +514,8 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 4"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 5"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 6"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点 2"
       - "[SS] 🇺🇸 美国 DXC Technology"
       - "[SS] 🇻🇳 越南 - Hải Dương - 1"
       - "[SS] 🇻🇳 越南 - Hải Dương - 10"
@@ -553,6 +574,8 @@ proxy-groups:
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 4"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 5"
       - "[SS] 🇺🇸 美国 - 洛杉矶 - 6"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点"
+      - "[VMess] 🇺🇸 美国 CloudFlare节点 2"
       - "[SS] 🇺🇸 美国 DXC Technology"
   - name: 🇹🇼 台湾
     type: select
